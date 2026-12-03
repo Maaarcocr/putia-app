@@ -1,0 +1,80 @@
+name: Oscuru App Store listing (temporary)
+
+# Temporary, approved by the owner on 2026-12-03, like the TestFlight workflow beside it: puts Oscuru's
+# App Store listing (scripts/app-store/listing.json in github.com/Maaarcocr/oscuru) and its
+# screenshots into App Store Connect with this team's App Store Connect key. It runs only on pushes
+# to this branch that change .github/oscuru-listing-request: an Oscuru commit hash, then " check" to
+# only see what would change. Remove it once Oscuru has its own App Store Connect key.
+on:
+  push:
+    branches: [claude/youthful-gates-jldvp7]
+    paths: [.github/oscuru-listing-request, .github/workflows/oscuru-app-store.yml]
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: oscuru-listing
+  cancel-in-progress: true
+
+jobs:
+  listing:
+    name: Put the listing in App Store Connect
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/oscuru-listing-request
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Read the request
+        id: request
+        run: |
+          read -r SHA MODE < .github/oscuru-listing-request || true
+          [[ "$SHA" =~ ^[0-9a-f]{40}$ ]] || { echo 'The request must start with a full commit hash.' >&2; exit 1; }
+          [[ -z "${MODE:-}" || "$MODE" == check ]] || { echo 'After the hash, only "check" may follow.' >&2; exit 1; }
+          echo "sha=$SHA" >> "$GITHUB_OUTPUT"
+          echo "mode=${MODE:-}" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: Maaarcocr/oscuru
+          ref: ${{ steps.request.outputs.sha }}
+          path: oscuru
+          persist-credentials: false
+      - name: The App Store screenshots
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ steps.request.outputs.mode }}
+        run: |
+          set -euo pipefail
+          RUNS=repos/Maaarcocr/oscuru/actions/workflows/app-store.yml/runs
+          # Screenshots still being made are waited for (up to 90 minutes), except to check.
+          if [[ -z "$MODE" ]]; then
+            for attempt in $(seq 1 180); do
+              STATUS=$(gh api "$RUNS?per_page=1" --jq '.workflow_runs[0].status')
+              [[ "$STATUS" == completed ]] && break
+              [[ "$attempt" == 1 ]] && echo "Waiting for Oscuru's App Store screenshots to be made."
+              sleep 30
+            done
+          fi
+          RUN=$(gh api "$RUNS?status=success&per_page=1" --jq '.workflow_runs[0].id')
+          gh api "$RUNS?status=success&per_page=1" --jq '.workflow_runs[0] | "Screenshots of \(.head_sha[0:7]), made \(.updated_at)"'
+          gh run download "$RUN" -R Maaarcocr/oscuru -n app-store-screenshots -D "$RUNNER_TEMP/screenshots"
+          find "$RUNNER_TEMP/screenshots" -name '*.png' | sort | sed "s|$RUNNER_TEMP/screenshots/||"
+      - name: Put the listing in App Store Connect
+        env:
+          ASC_PRIVATE_KEY_BASE64: ${{ secrets.ASC_PRIVATE_KEY_BASE64 }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          MODE: ${{ steps.request.outputs.mode }}
+        run: |
+          set -euo pipefail
+          umask 077
+          KEY="$RUNNER_TEMP/asc.p8"
+          printf '%s' "$ASC_PRIVATE_KEY_BASE64" | base64 --decode > "$KEY"
+          trap 'rm -f "$KEY"' EXIT
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet --disable-pip-version-check pyjwt cryptography
+          ASC_KEY_PATH="$KEY" "$RUNNER_TEMP/venv/bin/python" oscuru/scripts/asc.py listing "$RUNNER_TEMP/screenshots" ${MODE:+--check}
