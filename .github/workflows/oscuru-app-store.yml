@@ -65,16 +65,28 @@ jobs:
           find "$RUNNER_TEMP/screenshots" -name '*.png' | sort | sed "s|$RUNNER_TEMP/screenshots/||"
       - name: Put the listing in App Store Connect
         env:
+          # The listing needs a key with the App Manager role: OSCURU_ASC_KEY_ID and OSCURU_ASC_PRIVATE_KEY
+          # (the .p8 file's text, as it is). Without them, the TestFlight key is tried, which may only check.
+          LISTING_KEY: ${{ secrets.OSCURU_ASC_PRIVATE_KEY }}
+          LISTING_KEY_ID: ${{ secrets.OSCURU_ASC_KEY_ID }}
           ASC_PRIVATE_KEY_BASE64: ${{ secrets.ASC_PRIVATE_KEY_BASE64 }}
-          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          TESTFLIGHT_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           MODE: ${{ steps.request.outputs.mode }}
         run: |
           set -euo pipefail
           umask 077
           KEY="$RUNNER_TEMP/asc.p8"
-          printf '%s' "$ASC_PRIVATE_KEY_BASE64" | base64 --decode > "$KEY"
           trap 'rm -f "$KEY"' EXIT
+          if [[ -n "$LISTING_KEY" && -n "$LISTING_KEY_ID" ]]; then
+            printf '%s\n' "$LISTING_KEY" > "$KEY"
+            export ASC_KEY_ID="$LISTING_KEY_ID"
+            echo "With the App Manager key."
+          else
+            printf '%s' "$ASC_PRIVATE_KEY_BASE64" | base64 --decode > "$KEY"
+            export ASC_KEY_ID="$TESTFLIGHT_KEY_ID"
+            echo "::warning::No OSCURU_ASC_PRIVATE_KEY and OSCURU_ASC_KEY_ID: trying the TestFlight key, which App Store Connect may not let change the listing."
+          fi
           python3 -m venv "$RUNNER_TEMP/venv"
           "$RUNNER_TEMP/venv/bin/pip" install --quiet --disable-pip-version-check pyjwt cryptography
           ASC_KEY_PATH="$KEY" "$RUNNER_TEMP/venv/bin/python" oscuru/scripts/asc.py listing "$RUNNER_TEMP/screenshots" ${MODE:+--check}
