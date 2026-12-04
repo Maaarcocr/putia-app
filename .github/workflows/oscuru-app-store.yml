@@ -4,7 +4,8 @@ name: Oscuru App Store listing (temporary)
 # App Store listing (scripts/app-store/listing.json in github.com/Maaarcocr/oscuru) and its
 # screenshots into App Store Connect with this team's App Store Connect key. It runs only on pushes
 # to this branch that change .github/oscuru-listing-request: an Oscuru commit hash, then " check" to
-# only see what would change. Remove it once Oscuru has its own App Store Connect key.
+# only see what would change, or " submit" to send the version to App Review once the listing is in.
+# Remove it once Oscuru has its own App Store Connect key.
 on:
   push:
     branches: [claude/youthful-gates-jldvp7]
@@ -34,7 +35,7 @@ jobs:
         run: |
           read -r SHA MODE < .github/oscuru-listing-request || true
           [[ "$SHA" =~ ^[0-9a-f]{40}$ ]] || { echo 'The request must start with a full commit hash.' >&2; exit 1; }
-          [[ -z "${MODE:-}" || "$MODE" == check ]] || { echo 'After the hash, only "check" may follow.' >&2; exit 1; }
+          [[ -z "${MODE:-}" || "$MODE" == check || "$MODE" == submit ]] || { echo 'After the hash, only "check" or "submit" may follow.' >&2; exit 1; }
           echo "sha=$SHA" >> "$GITHUB_OUTPUT"
           echo "mode=${MODE:-}" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
@@ -51,7 +52,7 @@ jobs:
           set -euo pipefail
           RUNS=repos/Maaarcocr/oscuru/actions/workflows/app-store.yml/runs
           # Screenshots still being made are waited for (up to 90 minutes), except to check.
-          if [[ -z "$MODE" ]]; then
+          if [[ "$MODE" != check ]]; then
             for attempt in $(seq 1 180); do
               STATUS=$(gh api "$RUNS?per_page=1" --jq '.workflow_runs[0].status')
               [[ "$STATUS" == completed ]] && break
@@ -89,4 +90,9 @@ jobs:
           fi
           python3 -m venv "$RUNNER_TEMP/venv"
           "$RUNNER_TEMP/venv/bin/pip" install --quiet --disable-pip-version-check pyjwt cryptography
-          ASC_KEY_PATH="$KEY" "$RUNNER_TEMP/venv/bin/python" oscuru/scripts/asc.py listing "$RUNNER_TEMP/screenshots" ${MODE:+--check}
+          asc() { ASC_KEY_PATH="$KEY" "$RUNNER_TEMP/venv/bin/python" oscuru/scripts/asc.py "$@"; }
+          case "$MODE" in
+            check) asc listing "$RUNNER_TEMP/screenshots" --check || true; asc submit --check ;;
+            submit) asc listing "$RUNNER_TEMP/screenshots"; asc submit ;;
+            *) asc listing "$RUNNER_TEMP/screenshots" ;;
+          esac
