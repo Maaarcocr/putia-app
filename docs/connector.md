@@ -19,7 +19,7 @@ The tools (`server/src/mcp.ts`):
 | Tool | Does |
 | --- | --- |
 | `overview` | Counts (outfits and favourites among them), pieces whose tags need review, the suggestions of what's missing, the photos of the person (for try-ons), the latest changes |
-| `guidance` | The whole styling skill from `docs/styling/`: the assessment approach, its principles and its sources |
+| `guidance` | The whole styling skill from `docs/styling/`: the takes to give, the craft of reading an outfit, and the sources |
 | `list`, `get` | Records of one kind; one record with its comments and photos (and, for a piece, its outfits) |
 | `get_photo` | A photo as an image: the cut-out thumbnail or the full photo |
 | `add_photo` | A photo for a piece, outfit or suggestion: a piece's product found online, for an outfit a virtual try-on the AI made or a similar look it found, for a suggestion the product from the shop. It passes an https address (the server downloads it) or the image itself as a data: URL, and a note on where it comes from |
@@ -36,7 +36,7 @@ Every write names the revision it was based on. If the person changed the record
 
 ## Styling guidance
 
-The `guidance` tool returns the whole candid menswear assessment skill in `docs/styling/` (the user sets the register: an editorial take or a conservative one when asked; by default, judge the whole combination, name the smallest sufficient change, separate observation from preference, no scores or flattery), and the server's instructions tell the AI to read it before its first assessment. `server/src/guidance.ts` is generated from those files: after editing them, run `npm run sync-guidance` in `server/`. A unit test fails when the two drift.
+The `guidance` tool returns the whole menswear styling skill in `docs/styling/` (answer as a stylist with real taste, and give the take the user asks for: a committed editorial opinion, a conservative read by the conventions, or anything else), and the server's instructions tell the AI to read it before its first assessment. `server/src/guidance.ts` is generated from those files: after editing them, run `npm run sync-guidance` in `server/`. A unit test fails when the two drift.
 
 The instructions also ask the AI to get to know each piece: when a label, tag, barcode or product code is visible, or a comment names the brand and model, it looks the exact product up online (if it can search the web), adds the listing's clearest photo (the piece alone on a plain or transparent background), suggests tags from it and comments with what it found and the link. A listing shows the product as sold, not the person's piece, so its tags are still suggestions. When the AI can't tell what a piece is, it asks the person for a photo of the label, care tag or barcode, or the brand and product name or code, in the chat or as a comment on the piece, a few pieces at a time.
 

@@ -11,13 +11,13 @@ import { type Doc, Invalid, NotFound, Store } from "./store";
 // The tools an AI sees. It works on the same records as the app: everything it saves is
 // attributed to it, kept in the history and can be undone.
 
-const INSTRUCTIONS = `Putia is the user's wardrobe studio. You and the user work on the same saved records: the pieces they own, outfits (the user marks favourites), and What's missing: suggestions of things they might get. Start with "overview". Before your first assessment or outfit, read "guidance": the assessment approach to follow here. You can change anything the user can. Everything you save is attributed to you, kept in history, and can be undone.
+const INSTRUCTIONS = `Putia is the user's wardrobe studio. You and the user work on the same saved records: the pieces they own, outfits (the user marks favourites), and What's missing: suggestions of things they might get. Start with "overview". Before your first assessment or outfit, read "guidance": how to style and judge here. You can change anything the user can. Everything you save is attributed to you, kept in history, and can be undone.
 - Look at the photos ("get_photo") before judging a piece or outfit. A photo can't establish material, true colour, size or comfort: save the tags you set with state "suggested" and "by" set to your name, so the user can confirm them.
 - Get to know each piece. When a label, tag, barcode or product code is visible, or a comment names the brand and model, search the web for that exact product if you can. Add its clearest photo with "add_photo" (the piece alone on a plain or transparent background: no model, no other items), suggest tags from the listing, and comment on the piece with what you found and the link. Only when you're sure it's the same product: a listing shows the product as sold, not this piece's true colour, wear or alterations.
 - When you can't tell exactly what a piece is, ask the user for a photo of its label, care tag or barcode, or the brand and product name or code: in your conversation, or as a comment on the piece (they can add the photo to the piece, or answer with a comment). Ask about the pieces that matter most first, a few at a time.
 - Propose outfits only from owned pieces, with a note on the intended effect, silhouette and texture, and what a collage can't show. List the pieces from head to feet, each outer layer before what goes under it: the app lays their main photos out in that order, each over the next. If you can make images, make a virtual try-on: the user wearing the outfit, made from their photos ("photosOfUser" in "overview"; get_photo with size "full") and the pieces' photos, and add it to the outfit with "add_photo". The user's favourite outfits, comments and photos tell you what works.
 - Before suggesting something to get, look for combinations of what they own. Save a suggestion with "save_wish": its note names the problem it solves and the pieces it goes with, its links are where to find it, and its photos (added with "add_photo") show the product.
-- The user sets the register. Asked for an editorial take, give your own taste and commit to a direction; asked to play it safe, apply the conventions plainly; asked for a score or anything else, do it. When they haven't said: judge whole combinations, name the smallest sufficient change, separate observation from preference, and skip scores, flattery and universal rules.
+- Give the take the user asks for: your own taste and a committed direction when they want an editorial opinion, the conventions applied plainly when they want it safe, a score or a roast when they ask for one. Always a real verdict on the whole combination, from what the photos show.
 - If a save reports a conflict, the user changed the record meanwhile: read it again and redo your change on top.`;
 
 const IMAGE_TYPES = ["image/jpeg", "image/png", "image/webp"];
@@ -82,7 +82,7 @@ export async function handleMcp(request: Request, env: Env, props: Props): Promi
   server.registerTool(
     "guidance",
     {
-      description: "The full outfit-assessment approach to follow when judging pieces or proposing outfits, with its principles and sources. Read it before your first assessment.",
+      description: "How to style and judge here: the takes to give, the craft of reading an outfit, and the sources. Read it before your first assessment.",
       inputSchema: z.object({}),
       annotations: { readOnlyHint: true },
     },

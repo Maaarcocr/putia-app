@@ -39,7 +39,7 @@ An outfit is a set of owned pieces, shown as a collage made automatically from e
 - **Photos and comments** stay with the outfit: a mirror photo, how it went, the AI's assessment. An AI can add photos too: a virtual try-on of you wearing the outfit, or a similar look it found online.
 - **Photos of you.** On the Bench you keep a few full-length photos of yourself. A connected AI that can make images uses them, with the pieces' photos, to show you wearing its outfits.
 
-The AI follows the assessment approach in `docs/styling/`. You set the register: ask for an editorial take and it gives its own taste and commits to a direction; ask it to play it safe and it applies the conventions plainly. When you haven't said, it judges the whole combination, names the smallest sufficient change, separates observation from preference, and does not hand out rules, scores or flattery.
+The AI follows the styling approach in `docs/styling/`: it answers as a stylist with its own taste, and gives the take you ask for. Ask for an editorial opinion and it commits to a direction; ask it to play it safe and it applies the conventions plainly; ask for a score or a roast and you get one. It always gives a verdict, on the whole combination, from what the photos show.
 
 ## 4. What's missing
 

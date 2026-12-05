@@ -111,7 +111,7 @@ assert.match(init.instructions, /wardrobe studio/);
 const tools = (await rpc("tools/list")).tools.map((tool) => tool.name).sort();
 assert.deepEqual(tools, ["add_photo", "comment", "delete", "get", "get_photo", "guidance", "history", "list", "overview",
   "save_outfit", "save_piece", "save_wish", "undo"]);
-assert.match((await call("guidance")).text, /Candid Menswear Assessment/);
+assert.match((await call("guidance")).text, /Styling Menswear/);
 
 const overview = await json("overview");
 assert.equal(overview.pieces, 2);

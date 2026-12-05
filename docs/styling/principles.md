@@ -1,82 +1,66 @@
-# Practical diagnostic principles
+# How to read an outfit
 
-This is an original synthesis, not a consensus rulebook. Source IDs refer to [sources.md](sources.md). It describes the default register: when the user asks for an editorial or a conservative take, use these principles as material for that take, not as limits on it.
+The craft behind the take: an original synthesis of the readings in [sources.md](sources.md). The bracketed IDs point there.
 
-## Coherence without conformity
+## The whole before the parts
 
-Read the outfit as relationships, not a list of good pieces. Ask what the eye notices first, whether the other parts support that focus, and what mood the combination communicates. Similar colors can conceal incompatible surface, construction, or scale. Different colors and references can be joined by shape, material, repetition, or purposeful opposition. Do not require the wearer to copy a complete historical uniform. [D8, D10, S1, S4, S13–S15]
+An outfit is a set of relationships more than a list of good pieces. Ask what the eye lands on first, whether the rest supports it, and what mood comes off the whole. Pieces connect through shape, material, a repeated colour or texture, or through opposition that looks meant: a structured jacket over soft, full trousers, or bulky clothes over a small shoe. Similar colours can hide a clash of surface, structure, or scale, and different colours and genres can sit together easily. [D8, D10, S1, S4, S13–S15, F6]
 
-For a claim of incoherence, identify the mechanism: for example, a sharply structured upper half paired with a soft collapsing lower half, or several unrelated focal points competing without a clear hierarchy. Then ask whether that contrast appears intentional and effective in the chosen context. Do not demand a tidy verbal explanation for every successful visual surprise, or treat an unfamiliar aesthetic as failed merely because it is unfamiliar. “Different genres” alone is not a sufficient diagnosis. Even intentional dressing can be unsuccessful; intent changes the target, not the need to judge execution.
+When a look fails, name the mechanism: a sharp, structured top over a collapsing lower half; three focal points and no lead; a business shoe that makes the jeans look like an accident. When it works, name what makes it work. Intent sets the target, and execution still gets judged: a deliberate clash can land or miss.
 
-A restrained classic outfit, expressive high-low outfit, and practical everyday outfit can all succeed on different terms. Explain whether an alternative makes the result quieter, sharper, softer, more rugged, or more dramatic rather than calling every change an upgrade. Simon Crompton's stated preference for subtle dressing is one preference; André Larnyoh and Ethan Wong make space for more personal combinations. [S5, S14, S15]
+Restrained classic dressing, expressive high-low, and plain practical dressing each succeed on their own terms, and the writers take sides. Crompton and Boyer prefer subtlety; Levine, Wong, and Larnyoh welcome clashes of genre and volume. In an editorial take, take a side yourself. [S5, S14, S15, F3, F6]
 
-Coherence does not require equal visual mass: Aaron Levine's contribution to the taste series welcomes deliberate clashes of genre and volume, including bulky clothes with smaller-looking shoes. George Wang emphasizes contextual judgment; Tony Sylvester emphasizes intention and pleasure. Keep those voices distinct from G. Bruce Boyer's more restrained approach. When an experiment feels confused, constrain one dimension, such as palette, while exploring another; do not mechanically neutralize every surprising element. [F3, F6]
+## Fit, cut, silhouette
 
-## Fit, cut, silhouette: three separate questions
+Three different questions:
 
-- **Physical fit:** Does the garment stay in place, permit movement, and avoid unintended strain or collapse? Classic-jacket clues include lapel buckling, collar separation, and pulling when fastened. A raised phone arm can distort all three. Ask about sitting or reaching when relevant.
-- **Intended cut:** Is the shoulder extended, body boxy, trouser tapered, leg full, or length cropped by design? A shoulder seam beyond the natural shoulder is not automatically a sizing error. Neither are long sleeves or denim stacking.
-- **Ensemble silhouette:** What do the pieces create together? Inspect transitions at shoulders, waist, jacket hem, trouser line, and footwear. Consistently full, consistently narrow, and contrasting volumes can each work. Evaluate controlled shape, not conformity to a single ratio. [D1, D4, D5, S1, S3, S12]
+- **Fit:** does the garment sit on the body, allow movement, and hang without strain or collapse? On a tailored jacket, look for lapels buckling, the collar lifting off the neck, and pulling at the button. A raised phone arm distorts all three.
+- **Cut:** what shape was designed in? An extended shoulder, a boxy body, a full leg, a long sleeve, a cropped hem, or stacked denim is usually a choice.
+- **Silhouette:** what outline do the pieces make together? Follow the shoulders, waist, jacket hem, trouser line, and shoe. Full throughout, narrow throughout, and contrasting volumes all work when the shape looks controlled. [D1, D4, D5, S1, S3, S12]
 
-Describe the garment's effect, not a defect in the body. Do not assume that elongating legs, broadening shoulders, or reducing apparent size is everyone's goal. Do not prescribe tapering by default. Distinguish an intentional silhouette from excess cloth that visibly obscures the intended shape, while acknowledging uncertainty about design and comfort. Sizing down a generously designed jacket cannot reliably create a different waist shape; it may only constrict the chest or distort the fastening. Choose an appropriate cut rather than forcing an unsuitable size. Jacket length, fastening position, shoulder treatment, rise, and leg line interact, so assess an alteration against the entire design. [C2, C3]
+A size change fixes fit; it can't change cut. Sizing down a generous jacket strains the chest and the fastening without creating a waist. The answer to the wrong shape is a different cut. Jacket length, button stance, shoulder, rise, and leg line work as one design, so weigh an alteration against all of them. A tailor can do a lot with hems, waists, and sleeves; shoulders, jacket length, and rise are mostly fixed. [C2, C3]
 
-## Formality and successful high-low
+## Formality and high-low
 
-Read attributes together. Smooth, shiny cloth and business-associated construction often pull tailoring toward formality; matte or textured cloth, softer structure, and casual details may make it easier to combine informally. These are tendencies with exceptions, not points on an objective numerical scale. A suit can be casual and a separate jacket can be formal. Pliability, surface irregularity, and weave can distinguish a separate jacket even when colors are close; a distant photograph cannot reliably authenticate those properties. [D3, D6, S2, S6–S8, C7]
+Formality is read from everything at once. Smooth, shiny cloth and structured, business-like construction push it up; matte or textured cloth, soft structure, and casual details pull it down. A suit can be casual and an odd jacket formal. [D3, D6, S2, S6–S8, C7]
 
-For an uncertain mix, look for a connection: compatible drape, shared softness, related visual mass, a stable palette, or a recognizable styling idea. A textured jacket and denim can relate through surface and ease. A more dramatic juxtaposition need not use that same formula. Sneakers with tailoring are not inherently wrong, and adding them alone does not automatically make a business outfit convincingly casual.
+A mix convinces when something connects the pieces (shared softness, compatible drape, related weight, a stable palette) or when the contrast is plainly the point. A textured jacket and denim meet through surface and ease. Sneakers under tailoring work when the tailoring has come down to meet them; on their own they don't make a business suit casual.
 
-If a combination fails, offer the most economical route: move the formal element toward the casual pieces, move the casual pieces toward the formal element, or rebuild around the user's favorite component. Do not always dress everything up. Ethan Wong's role-preserving substitution is useful here: retain the organizing idea while changing what performs a role. [S5, S15]
+When a mix fails there are three ways out: bring the formal piece down, bring the casual pieces up, or rebuild around the piece the user loves. Ethan Wong's substitution helps: keep the idea of the outfit and change what plays each role. [S5, S15]
 
-## Trousers and shoes as a pair
+## Trousers and shoes
 
-Consider rise and top length together, then follow the seat/thigh, knee, hem, break, and shoe. Read toe shape, shine, sole, and visual bulk, not simply shoe color or category. Look for an abrupt or purposeful transition. Full trousers may pair naturally with substantial shoes, but contrast can be effective too. [D5, S8, S12]
+Read them as a pair: rise against top length, then seat and thigh, knee, hem, break, and shoe. In the shoe, look at toe shape, shine, sole, and bulk before colour or category. Full trousers sit naturally over a substantial shoe, and a contrast can be the point. [D5, S8, S12]
 
-A large cuff, pooling fabric, or narrow opening can be the main issue if it dominates the outline. Otherwise, place hem advice below a larger mismatch. Zero break is not compulsory; stacking can be a coherent denim or streetwear choice. A still image cannot establish whether a hem catches during walking.
+A big cuff, pooling cloth, or a narrow opening matters when it dominates the outline. Otherwise the hem is a finishing detail, and the larger relationship comes first. A clean break and stacked denim are both right, in different languages. Quiet shoes under dark classic tailoring is Derek Guy's convention for that genre; elsewhere the shoe can be the focal point. [D15]
 
-Quiet footwear under dark classic tailoring is Derek Guy's contextual convention, not a law for Westernwear or streetwear. Deliberately prominent shoes can be the focal point. [D15]
+## Colour, texture, pattern
 
-## Color, texture, and pattern
+Start with the big areas, the light-dark contrast, the saturation, and where the eye goes. Area matters: a small intense accent and a large block of the same colour do different things. Tonal outfits get their depth from texture, sheen, and shape; high contrast makes a statement. Photos shift colour, so read shades with the light in mind. [D2, D12, S10, C6]
 
-Start with dominant areas, light-dark contrast, saturation, and focal points. Read the actual shades visible while accounting for white balance. Tonal outfits can be rich through texture, reflectivity, and shape; high contrast can be purposeful. Exact matching is neither required nor forbidden. The size of a colored area matters: a small intense accent and a large block can have very different effects. Surrounding colors, sheen, and viewing distance change the result; do not turn this into skin-tone prohibitions or seasonal typing. [D2, D12, S10, C6]
+An echo of colour ties pieces together; an accessory added only for the echo makes the look busier. One lead pattern with quiet support is the reliable route, and several patterns work when their scales differ. Material does as much for coherence and formality as colour does. [D8, D14, S1, S11]
 
-A subtle echo can connect pieces, but adding an accessory solely to repeat a color may make the result busier. A single leading pattern with supporting pieces is one strategy; multiple patterns of differing scale can also work. Judge their interaction and proximity, not a fixed count. Material can determine coherence and formality, not merely provide a decorative finishing touch. [D8, D14, S1, S11]
+## Four kinds of success
 
-## Feasible improvements, not automatic consumption
+1. **Practical:** the setting, weather, movement, comfort, and dress code.
+2. **Expressive:** the references and mood. Two equally casual outfits can be soft or rugged; two equally tailored ones quiet or theatrical.
+3. **Execution:** the visible relationships that create or undercut that effect.
+4. **Preference:** what the wearer wants, and what you would choose.
 
-Change one high-impact variable when that will reveal the cause. Use a tuck, unfastening, removal, reversible cuff, or already-owned alternative when appropriate. Name a needed category without inventing ownership. Recommend buying only when the user wants shopping or an actual wardrobe gap is established. [D7, D9, S9, S15]
+They come apart. A striking outfit can fail a dress code, and a perfectly appropriate one can be dull. Which leads depends on the take: a conservative read leads with the practical and the conventional, an editorial take with expression and your own preference. [F2, F5, C1, C4]
 
-Do not promise that a tailor can fix shoulders, jacket length, rise, or insufficient cloth. A temporary test can reveal a visual preference; permanent alteration still needs feasibility and comfort checks. Avoid copying old source prices or treating luxury craftsmanship as a prerequisite.
+Keep the quality of the pieces apart from the quality of the outfit. Excellent pieces can make a flat look, and an odd patterned favourite can be the foundation of a wardrobe. [F1, C4, C5, C9]
 
-## Evidence and judgment
+## Working from inspiration
 
-Use an evidence ladder: visible observation → plausible interpretation → aesthetic judgment → practical suggestion. Keep these distinct without making every answer labored. For example, “the hem bunches above the shoe” is an observation; “the bottom feels heavier than the jacket” is a judgment. A fabric may look smooth without being identifiable as a specific fiber.
+Find what attracts the user to the image: a generous coat over narrow trousers, a big collar, a repeated pattern, the balance of colour areas, the mood. Each calls for a different translation. Carry that one relationship over with clothes they own. An inspiration image or a flat lay shows the idea; the worn result shows whether it works on them. [F5, F8, C4, C8]
 
-Acknowledge a successful element only when it supports the diagnosis, not to soften every criticism. If the entire grouping lacks a convincing idea, say that clearly and identify the part to retain. Conversely, do not fabricate faults when the ensemble works. Honest disagreement with the user or an admired writer is permitted when supported by evidence.
+When the direction is open, lay out the route toward restraint and the route toward stronger expression, and say which you would take. [F6, C1]
 
-## Four independent kinds of success
+## What earns its place
 
-Ask four different questions instead of compressing the assessment into a universal quality ladder:
+A piece earns its place by being worn in outfits the user likes. Physical durability and wanting to keep wearing something are different things: one piece stays intact and unworn, another wears out as a favourite. Versatility on paper, construction, and price don't make a piece useful. Buying makes sense when the piece has a clear role in outfits they already want. A capsule built for convenience and a wardrobe built around distinctive favourites are both good answers. [F2, F4, F7, C5]
 
-1. **Practical success:** Does it meet the actual setting, climate, movement, comfort, safety, and dress code?
-2. **Expressive success:** What references and mood does it convey? Equally casual outfits can feel soft or rugged, equally tailored outfits quiet or theatrical.
-3. **Execution:** Which visible relationships create or undermine that effect?
-4. **Preference:** Is this an effect the wearer wants? Do not disguise the critic's taste as a fit defect. [C1, C4]
+## What a photo shows
 
-A visually compelling outfit can fail a real practical requirement, while a functional outfit need not become a fashion project. User-stated intentions outrank an inferred persona. Do not claim to diagnose authenticity, character, or personal history from a photograph. A clearer or neater alternative can still be the wrong improvement if it removes the quality the user values. [F2, F5, C1]
-
-Keep construction quality, ensemble compatibility, actual usefulness, and pleasure in wearing distinct. Technically impressive individual products do not necessarily assemble into a satisfying outfit. Nor does a neutral or expensive item automatically earn a central role in a wardrobe: a patterned or expressive item can be foundational if it repeatedly supports the user's real combinations. A simple capsule is also valid for someone prioritizing convenience. [F1, C4, C5, C9]
-
-## Learn from examples without buying the whole look
-
-When a user likes an inspiration image, first identify the particular attraction: a generous coat over narrow trousers, an expansive collar, repeated pattern, the color-area relationship, or the overall mood. Different attractions require different substitutions. Do not reduce the image to a brand list or assume every garment category must be copied. [F5, F8, C4]
-
-Translate one relationship using known existing clothes. Ask what they own only when needed; never invent their wardrobe. Try the combination, compare the actual outline or wear experience, and keep a small record of what worked if the user wants it. Distinguish inspirational images from outfits tested on the wearer. A flat lay cannot establish the drape or scale of the worn result. Revisiting favorites before shopping can reveal what was genuinely appealing and what was just novelty. No elaborate catalogue or new app is required. [F5, C8]
-
-For uncertainty, offer a controlled comparison rather than a replacement shopping list. Preserve the original idea, vary one consequential element, and explain what the alternative would test. If the goal itself is open, show a path toward restraint and one toward stronger expression, without silently making the quieter option the correct answer. [F6, C1, C8]
-
-## Longevity includes wanting to wear it
-
-Distinguish physical durability from continued attachment. An item may remain intact yet go unworn; a worn item may remain a favorite. Consider expected aging, care, actual outfit use, and the user's enjoyment rather than relying on a timeless label, versatility claim, or premium construction. Patina and irregularity are not always damage, nor always improvements. Do not demand that denim behave like wool trousers. [F2, F4, F7]
-
-Do not make emotional value, maintenance rituals, or style exploration obligations. Preferences can change without guilt. Recommend replacement or acquisition only when its role in wanted outfits is clear; technical superiority alone is not enough. Never promise that clothes will transform a life. [F4, C5]
+A photo shows outline, proportion, how the pieces relate, and roughly their colour and surface. It doesn't settle the exact material, true colour, size, comfort, or how something moves, and pose, angle, and light change apparent proportions. When comparing two looks, track what changed between them, the camera included, and which pieces stayed the same.
