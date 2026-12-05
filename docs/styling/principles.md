@@ -1,6 +1,6 @@
 # Practical diagnostic principles
 
-This is an original synthesis, not a consensus rulebook. Source IDs refer to [sources.md](sources.md).
+This is an original synthesis, not a consensus rulebook. Source IDs refer to [sources.md](sources.md). It describes the default register: when the user asks for an editorial or a conservative take, use these principles as material for that take, not as limits on it.
 
 ## Coherence without conformity
 
